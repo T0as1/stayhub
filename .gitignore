@@ -1,0 +1,21 @@
+# Build output
+target/
+
+# Local databases of the application
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Editors and the operating system
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+
+# Personal Claude Code settings
+.claude/settings.local.json
